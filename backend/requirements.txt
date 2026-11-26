@@ -1,0 +1,13 @@
+fastapi
+pydantic
+qiskit
+qiskit-aer
+pylatexenc
+matplotlib
+numpy
+python-multipart
+python-dotenv
+anthropic[bedrock]
+nbformat
+uvicorn[standard]
+gunicorn
