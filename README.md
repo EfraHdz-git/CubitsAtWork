@@ -127,6 +127,8 @@ npm run dev                      # http://localhost:5173
 - The standalone Qiskit code export imports `execute`, which was removed in Qiskit 1.0; with a current Qiskit it needs a small edit to use `transpile` plus `backend.run` (the notebook export already does this).
 - No authentication or rate limiting on the API.
 
+> **About this repository.** This is a public snapshot of a project I develop privately. It was published with credentials, account identifiers and private data removed, so its history starts at publication.
+
 ## Author
 
 Built by Efraim Hernandez · https://efraprojects.com
